@@ -1,6 +1,6 @@
 ---
 name: sigmaos-traveling-ruby-maintenance
-description: Maintain SigmaOS-traveling-ruby (system): traveling-ruby platform GUI toolkit component
+description: "Maintain SigmaOS-traveling-ruby (system): traveling-ruby platform GUI toolkit component"
 ---
 
 # SigmaOS-traveling-ruby Maintenance & Parity Skill
