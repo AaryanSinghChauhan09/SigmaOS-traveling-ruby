@@ -3,7 +3,7 @@ name = "SigmaOS-traveling-ruby"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "traveling-ruby platform GUI toolkit component"
+description = "traveling-ruby multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
