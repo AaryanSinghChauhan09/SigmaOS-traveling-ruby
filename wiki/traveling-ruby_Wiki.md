@@ -4,7 +4,7 @@ traveling-ruby platform GUI toolkit component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-traveling-ruby`
 - **Maturity:** Implemented
 - **Language:** rust
 
