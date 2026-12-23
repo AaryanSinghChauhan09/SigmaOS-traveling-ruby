@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-traveling-ruby` code, tests, manifest
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-traveling-ruby" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
